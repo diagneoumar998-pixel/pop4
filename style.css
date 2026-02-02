@@ -1,0 +1,57 @@
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+}
+ul{
+    display: flex;
+    list-style: none;
+}
+a{
+    margin: 15px;
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    color: black;
+
+}
+a:hover{
+    background-color: black;
+    color: white;
+}
+.Accueil{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    color: white;
+}
+.produits{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(89, 224, 10);
+    color: white;
+}
+.pp{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:orangered;
+    color: white;
+}
+.contact{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(176, 206, 44);
+    color: white;
+}
